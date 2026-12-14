@@ -1,0 +1,15 @@
+Write a clear, beginner-friendly historical trend narrative for the stock summary below.
+
+Cover these points in 2-3 short paragraphs (or concise bullet points + 1 short summary paragraph):
+- Overall direction from start_close to end_close and period_return_pct over trading_days.
+- Price range (period_low to period_high) and how end_close compares to latest_ma_20; if latest_ma_20 is null, state that fewer than 20 trading days of prior history exist to form a 20-day moving average.
+- Volatility level (daily_volatility_pct and annualized_volatility_pct) and average daily volume.
+- Notable single-day moves from top_gains and top_drops (cite exact dates and percentages).
+- Any event listed in split_events (if present), explaining it as an unadjusted split/extreme single-day event rather than typical trading volatility.
+
+Strict accuracy & safety checks:
+- Copy every number verbatim from the JSON below so learners can verify every figure against the statistics table.
+- Describe past data only; never use words like "buy", "sell", "hold", "target", "will rise", or "predict".
+
+Use ONLY numbers from this computed summary JSON:
+{summary_json}

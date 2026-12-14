@@ -1,0 +1,15 @@
+Compare the historical behavior of the two stock symbols over the exact same period using ONLY the computed summary JSON below.
+
+Cover:
+- Overall period return (period_return_pct) and start-to-end closing prices for each symbol.
+- Volatility comparison (daily_volatility_pct and annualized_volatility_pct) — which symbol had wider daily swings and which was calmer.
+- 20-day moving average context (latest_ma_20 vs. end_close) and average daily volume.
+- Biggest single-day gain/drop for each symbol, plus any split_events warning if present.
+
+Do NOT declare a "winner" to invest in or suggest which symbol a learner should prefer financially.
+
+Symbol 1 summary JSON:
+{summary_one_json}
+
+Symbol 2 summary JSON:
+{summary_two_json}

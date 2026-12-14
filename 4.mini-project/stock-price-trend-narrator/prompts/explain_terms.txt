@@ -1,0 +1,9 @@
+Explain two technical concepts—**20-Day Moving Average** and **Volatility**—in plain, everyday language for a learner.
+
+Anchor your explanation directly to the computed numbers for {symbol} below:
+- Explain what the 20-day moving average represents and reference latest_ma_20 ({latest_ma_20}) versus end_close ({end_close}). If latest_ma_20 is null, explain why (fewer than 20 trading days of prior history).
+- Explain what daily and annualized volatility measure and reference daily_volatility_pct ({daily_volatility_pct}%) and annualized_volatility_pct ({annualized_volatility_pct}%).
+- Keep the explanation strictly educational and descriptive of historical data only.
+
+Computed summary JSON:
+{summary_json}
